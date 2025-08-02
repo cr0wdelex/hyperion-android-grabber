@@ -55,7 +55,7 @@ dependencies {
     implementation "com.android.support:preference-leanback-v17:$android_support_version"
     implementation 'com.android.support.constraint:constraint-layout:1.1.0'
 
-    implementation 'nl.dionsegijn:konfetti:1.1.2'
+    implementation 'nl.dionsegijn:konfetti:1.3.2'
     // required for konfetti
     implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
 
